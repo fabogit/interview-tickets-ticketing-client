@@ -1,4 +1,4 @@
-# interview-tickets-ticketing-client
+# tickets-ticketing-client
 
 > An Angular 14 single-page application (SPA) featuring reactive RxJS state management, FontAwesome iconography, and issue ticket lifecycle operations.
 
@@ -8,13 +8,13 @@
 
 ## 📌 Architecture & Overview
 
-`JobInterview_tickets-client` is the client-facing presentation application developed as a companion interface to [`interview-tickets-ticketing-server`](https://github.com/fabogit/interview-tickets-ticketing-server). Built on Angular 14, it delivers an interactive dashboard for managing support tickets, creating new issues, toggling completion states, and streaming message updates.
+`tickets-ticketing-client` is the client-facing presentation application developed as a companion interface to [`tickets-ticketing-server`](https://github.com/fabogit/interview-tickets-ticketing-server). Built on Angular 14, it delivers an interactive dashboard for managing support tickets, creating new issues, toggling completion states, and streaming message updates.
 
 The application adheres to classic Angular component-service architecture: components handle DOM interaction and event dispatching, while injectable singleton services manage HTTP persistence and reactive UI state via RxJS `Subject` streams.
 
 ```
 +-------------------------------------------------------------------------+
-|                       JobInterview_tickets-client                       |
+|                        tickets-ticketing-client                         |
 |                                                                         |
 |  [ User Browser ]                                                       |
 |         |                                                               |
@@ -53,7 +53,7 @@ The application adheres to classic Angular component-service architecture: compo
 * **Key Patterns:**
   * **Reactive State Coordination:** Utilizing an injectable `UiService` with RxJS `Subject` to manage visibility state (e.g. toggling the Add Ticket form) across decoupled sibling components without prop drilling.
   * **Observable HTTP Services:** Encapsulating REST API calls within `TicketService` and `UserService` returning typed `Observable<T>` streams.
-  * **Paired Client-Server Integration:** Built to communicate with [`interview-tickets-ticketing-server`](https://github.com/fabogit/interview-tickets-ticketing-server) at `http://localhost:3000`.
+  * **Paired Client-Server Integration:** Built to communicate with [`tickets-ticketing-server`](https://github.com/fabogit/interview-tickets-ticketing-server) at `http://localhost:3000`.
 
 ---
 
@@ -94,7 +94,7 @@ The application adheres to classic Angular component-service architecture: compo
 
 * Node.js `>= 16.0.0`
 * Angular CLI `>= 14.0.0` (`npm install -g @angular/cli`)
-* Active backend instance of [`interview-tickets-ticketing-server`](https://github.com/fabogit/interview-tickets-ticketing-server) running on port `3000`
+* Active backend instance of [`tickets-ticketing-server`](https://github.com/fabogit/interview-tickets-ticketing-server) running on port `3000`
 
 ### Installation
 
